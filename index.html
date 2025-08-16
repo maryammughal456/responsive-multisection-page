@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">BrandName</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Our Product</h1>
+      <p>Innovative solutions for modern problems.</p>
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+    <div class="hero-image">
+      <img src="assets/hero.jpg" alt="Hero Image" />
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>We build responsive, elegant web experiences tailored for your needs.</p>
+    </div>
+    <div class="about-image">
+      <img src="assets/about-us.jpg" alt="About Image" />
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <h2>Our Services</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <img src="assets/icon-1.png" alt="Icon" />
+        <h3>Design</h3>
+        <p>Modern, responsive UI/UX design.</p>
+      </div>
+      <div class="feature-card">
+        <img src="assets/icon-2.png" alt="Icon" />
+        <h3>Development</h3>
+        <p>Clean, scalable code with best practices.</p>
+      </div>
+      <div class="feature-card">
+        <img src="assets/icon-3.png" alt="Icon" />
+        <h3>SEO</h3>
+        <p>Optimized for search engines and speed.</p>
+      </div>
+      <div class="feature-card">
+        <img src="assets/icon-4.png" alt="Icon" />
+        <h3>Support</h3>
+        <p>24/7 customer support and updates.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <h2>What People Say</h2>
+    <div class="testimonial">
+      <img src="assets/avatar2.svg" alt="Avatar" />
+      <p>"Amazing service and beautiful design!"</p>
+      <h4>Ali Raza, Developer</h4>
+    </div>
+    <div class="testimonial">
+      <img src="assets/avatar1.svg" alt="Avatar" />
+      <p>"Highly recommend for any web project."</p>
+      <h4>Sana Khan, Designer</h4>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 BrandName. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
